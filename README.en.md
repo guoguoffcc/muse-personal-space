@@ -82,3 +82,12 @@ docs/
 ## License
 
 [MIT](LICENSE)
+
+## Borrowed ideas (muse-os)
+
+The internal-platform block borrows four design ideas from [fuzionix/muse-os](https://github.com/fuzionix/muse-os) (MIT), without adopting its desktop system wholesale:
+
+1. **System-meter history charts**: quota/disk/memory readings kept over time as trend lines, not just current values
+2. **Storage breakdown by type**: disk usage split by directory/type so the big consumers are obvious
+3. **Audit log**: inventory runs, refreshes and manual marks are logged and traceable
+4. **App-registry-style extension**: new modules plug in as registry entries (name/type/status) without changing the core structure
