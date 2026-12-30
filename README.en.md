@@ -43,6 +43,12 @@ Written into the dashboard and into the assistant's rules:
 - Publishing, spending, and card binding need the owner's approval first
 - Estimates must be labeled; never invent per-task token numbers
 
+## Layout and intake rules
+
+- **Collapsible structure**: uniform across all five blocks — the first group of each block is shown in full; later subcategories are collapsed by default (title and item count only), expand on click and collapse on click again. Search/filter auto-expands everything so matches are never hidden.
+- **Long-name layout**: the name column keeps a minimum width and wraps; long names wrap on narrow phone screens instead of squeezing other columns or truncating into unreadability. Verify with the longest name at phone width.
+- **Prompt intake of new assets**: a newly registered asset or compute service is added to its block as soon as it is verified — do not wait for the next full inventory. Mark the row as pinned so full inventories and lightweight refreshes never delete or rename it, preventing a stale inventory from rolling it back.
+
 ## Hybrid refresh (4×/day, near-zero quota)
 
 | When | Type | Scope |
