@@ -4,8 +4,6 @@
 
 Manage your Muse assistant like a computer: **storage, tasks, and functions** are the machine itself; **external assets, available compute, content pipeline, and scheduling rules** are the peripherals and job system. Personal Space is a dashboard (Space) that shows at a glance: what you have, what is running, what expires soon, and what to do next.
 
-> Sanitized screenshot coming soon
-
 ## The five blocks
 
 ### 1. Internal platform
@@ -45,7 +43,8 @@ Written into the dashboard and into the assistant's rules:
 
 ## Layout and intake rules
 
-- **Collapsible structure**: uniform across all five blocks — the first group of each block is shown in full; later subcategories are collapsed by default (title and item count only), expand on click and collapse on click again. Search/filter auto-expands everything so matches are never hidden.
+- **Layout defaults (first group expanded per block / rest collapsed)**: however the dashboard is opened, the overview shows only each block's first group in full; later subcategories are collapsed by default (title and item count only), expand on click and collapse on click again. Single-block tabs use the same collapsing. Every open returns to this default — it never carries over a previous expanded state. Search auto-expands everything so matches are never hidden.
+- **Alert items and filtering**: alert items (e.g. expiring soon, abnormal) may be placed in a prominent first position, but must not break the defaults above — they must not change the first-group-expanded layout or hide other content. Clicking an alert to filter must be clearable: the filtered state shows a clear indicator with a "Clear" control, and clicking "Overview" clears the filter and returns to the default layout.
 - **Long-name layout**: the name column keeps a minimum width and wraps; long names wrap on narrow phone screens instead of squeezing other columns or truncating into unreadability. Verify with the longest name at phone width.
 - **Prompt intake of new assets**: a newly registered asset or compute service is added to its block as soon as it is verified — do not wait for the next full inventory. Mark the row as pinned so full inventories and lightweight refreshes never delete or rename it, preventing a stale inventory from rolling it back.
 
@@ -81,8 +80,6 @@ SKILL.md           Replication instructions (for Muse to read)
 LICENSE            MIT
 template/
   example-data.json  Fictional example data
-docs/
-  screenshot-placeholder.png  Sanitized screenshot placeholder
 ```
 
 ## License
