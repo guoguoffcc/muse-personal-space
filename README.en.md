@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | English
 
+**Once you start with Muse, using these two projects in your own account will help your Muse understand you better.**
+
 Manage your Muse assistant like a computer: **storage, tasks, and functions** are the machine itself; **external assets, available compute, content pipeline, and scheduling rules** are the peripherals and job system. Personal Space is a dashboard (Space) that shows at a glance: what you have, what is running, what expires soon, and what to do next.
 
 ![Personal Space five-block overview (fictional example data)](docs/example-dashboard.svg)
