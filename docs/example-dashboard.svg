@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" font-family="sans-serif">
+<rect width="960" height="640" fill="#f6f7f9"/>
+<text x="40" y="52" font-size="30" font-weight="bold" fill="#1a1a2e">个人空间 Personal Space（示例数据）</text>
+<text x="40" y="84" font-size="16" fill="#666">五块一屏看清：有什么 · 什么在跑 · 什么快到期 · 下一步干什么</text>
+<rect x="40" y="110" width="420" height="130" rx="14" fill="#ffffff" stroke="#dde1e8"/>
+<text x="64" y="152" font-size="21" font-weight="bold" fill="#1a1a2e">1 内部平台 Internal</text>
+<text x="64" y="188" font-size="17" fill="#333">额度快照 Quota 42% 已用</text>
+<text x="64" y="218" font-size="15" fill="#777">存储 3.2G / 100G · 定时任务 12 个</text>
+<rect x="64" y="198" width="360" height="10" rx="5" fill="#e8ebf0"/><rect x="64" y="198" width="151" height="10" rx="5" fill="#4a7dd4"/>
+<rect x="500" y="110" width="420" height="130" rx="14" fill="#ffffff" stroke="#dde1e8"/>
+<text x="524" y="152" font-size="21" font-weight="bold" fill="#1a1a2e">2 外部资产 External assets</text>
+<text x="524" y="188" font-size="17" fill="#333">示例站点 example-site</text>
+<text x="524" y="218" font-size="15" fill="#777">示例云盘 · 示例邮箱通道 · 状态：正常</text>
+<rect x="40" y="260" width="420" height="130" rx="14" fill="#ffffff" stroke="#dde1e8"/>
+<text x="64" y="302" font-size="21" font-weight="bold" fill="#1a1a2e">3 可用算力 Available compute</text>
+<text x="64" y="338" font-size="17" fill="#333">示例 GPU 服务 A：36 小时</text>
+<text x="64" y="368" font-size="15" fill="#777">示例 API 服务 B：到期 30 天内标红</text>
+<rect x="500" y="260" width="420" height="130" rx="14" fill="#ffffff" stroke="#dde1e8"/>
+<text x="524" y="302" font-size="21" font-weight="bold" fill="#1a1a2e">4 内容流水线 Pipeline</text>
+<text x="524" y="338" font-size="17" fill="#333">选题 → 图片 → 视频</text>
+<text x="524" y="368" font-size="15" fill="#777">运行中 / 建设中 / 规划</text>
+<rect x="40" y="410" width="880" height="130" rx="14" fill="#ffffff" stroke="#dde1e8"/>
+<text x="64" y="452" font-size="21" font-weight="bold" fill="#1a1a2e">5 调度规则 Scheduling rules</text>
+<text x="64" y="488" font-size="17" fill="#333">生成任务优先外部免费算力</text>
+<text x="64" y="518" font-size="15" fill="#777">发布/花钱/绑卡先经主人批准</text>
+</svg>

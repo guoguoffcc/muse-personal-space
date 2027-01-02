@@ -4,6 +4,8 @@
 
 Manage your Muse assistant like a computer: **storage, tasks, and functions** are the machine itself; **external assets, available compute, content pipeline, and scheduling rules** are the peripherals and job system. Personal Space is a dashboard (Space) that shows at a glance: what you have, what is running, what expires soon, and what to do next.
 
+![Personal Space five-block overview (fictional example data)](docs/example-dashboard.svg)
+
 ## The five blocks
 
 ### 1. Internal platform
@@ -59,10 +61,21 @@ Manual "refresh quota" and "re-inventory" buttons included. One full inventory a
 
 ## Quick start
 
-1. Install `SKILL.md` as a custom skill in your Muse
-2. Tell your assistant: "Build my dashboard following the Personal Space skill"
-3. The assistant inventories your storage / tasks / functions / external assets / compute, fills the `template/` structure, and generates your Space
-4. Schedule the hybrid refresh rhythm
+No technical skills needed: copy the prompt below and send it to your Muse.
+
+```text
+Please build me a personal operations dashboard Space following the open-source
+muse-personal-space structure: five blocks — internal platform (storage / tasks /
+functions / quota snapshot), external assets, available compute, content pipeline,
+and scheduling rules. First inventory my existing storage, scheduled tasks, external
+assets, and compute, and fill in the dashboard. Expand only the first group per
+block and collapse the rest; alerts may sit on top but must not break the default
+layout; add newly verified assets immediately and pin them. Record only name, type,
+status, and expiry — never any secret. Then schedule a full inventory each morning
+plus three lightweight refreshes a day.
+```
+
+Alternatively, install `SKILL.md` from this repo as a custom skill and tell your assistant: "Build my dashboard following the Personal Space skill".
 
 ## Sanitization red lines (check before sharing)
 
@@ -78,9 +91,20 @@ README.md          Chinese readme
 README.en.md       This file
 SKILL.md           Replication instructions (for Muse to read)
 LICENSE            MIT
+docs/
+  example-dashboard.svg  Five-block overview diagram (fictional data)
 template/
   example-data.json  Fictional example data
+CONTRIBUTING.md    How to contribute
 ```
+
+## Contributing
+
+Issues and suggestions are welcome: a better layout, field, or scheduling rule you worked out in use, or any unclear documentation — please tell us. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Sister project
+
+- [Muse Daily Plan](https://github.com/guoguoffcc/muse-daily-plan): three times a day, three separate messages — daily check-in, today's plan, item status. Personal Space shows what you have; Daily Plan drives what you do each day.
 
 ## License
 
